@@ -88,8 +88,8 @@ def user_menu(user: dict) -> bool:
 		case 4:
 			clear_console()
 			print('Digite os novos valores para:\n')
-			new_height = float(input('Altura: '))
-			new_weight = float(input('Peso: '))
+			new_height = float(input('Altura: ').replace("," , "."))
+			new_weight = float(input('Peso: ').replace("," , "."))
 			new_objective = int(input('Objetivo:\n1 - Hipertrofia\n2 - Emagrecer\n'))
    
 			new_data = [new_height, new_weight, new_objective, user['id']]	

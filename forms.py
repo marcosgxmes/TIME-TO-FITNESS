@@ -10,8 +10,8 @@ def form_register() -> dict:
   name = input('\n\nNome: ')
   email = input('Email: ')
   password = getpass('Senha: ')   
-  height = float(input('Altura: '))
-  weight = float(input('Peso: '))
+  height = float(input('Altura: ').replace("," , "."))
+  weight = float(input('Peso: ').replace("," , "."))
   objective = int(input('Objetivo:\n1 - Hipertrofia,\n2 - Emagrecer:\n'))
 
   user = {
